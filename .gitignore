@@ -1,0 +1,17 @@
+# 后端配置（含线上凭据，不进仓库）
+cloud.config.js
+
+# 导出产物
+观众场刊-离线版.html
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 调试与备份
+_build/
+*.bak
+*.bak-*
+*.log

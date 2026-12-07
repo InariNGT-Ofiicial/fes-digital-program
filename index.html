@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#443b85">
+  <title>观众电子场刊</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="sitehead"><div class="topwrap">
+    <a class="brand" href="#home"><img class="brandlogo" src="assets/logo.png" alt="江城学园FES"></a>
+    <nav aria-label="场刊导航" id="nav"></nav>
+  </div></header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="foot" id="foot"></footer>
+  <div id="notice" class="toast" role="status"></div>
+  <dialog id="zoom" aria-labelledby="zoom-title">
+    <div class="dialogbar"><h2 id="zoom-title">场地图原图</h2><button class="secondary" id="close-zoom">关闭</button></div>
+    <div class="mapscroll" id="zoom-content"></div>
+  </dialog>
+  <noscript>请启用 JavaScript 以查看互动场刊。</noscript>
+  <script src="guide-data.js"></script>
+  <script src="guide.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+  <script src="cloud.config.js"></script>
+  <script src="cloud.js"></script>
+  <script src="visit.js"></script>
+</body>
+</html>
